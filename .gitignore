@@ -1,0 +1,14 @@
+.terraform/
+.terraform.lock.hcl.bak
+*.tfstate
+*.tfstate.*
+tfplan
+destroy.tfplan
+tfplan.txt
+ai-report.txt
+tflint.txt
+checkov.txt
+infracost.txt
+*_exit_code.txt
+.env
+*.pem
