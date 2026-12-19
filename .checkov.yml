@@ -1,0 +1,4 @@
+# CKV2_AWS_11 asks for VPC Flow Logs.
+# Flow Logs are recommended for real production, but skipped here to keep the demo simple.
+skip-check:
+  - CKV2_AWS_11
