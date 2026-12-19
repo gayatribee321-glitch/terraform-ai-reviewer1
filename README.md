@@ -6,7 +6,7 @@ When someone opens a Pull Request, the pipeline checks the code, scans for secur
 
 > **Rule of this project:** AI explains the risk. Security tools enforce the risk. Humans approve production. Terraform applies only after approval.
 
-![Architecture](architecture.png)
+
 
 ## What it does
 
